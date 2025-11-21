@@ -1,3 +1,4 @@
-./.DS_Store
-./akismet
-./**.php
+**.DS_Store
+akismet/
+ml-slider/
+**.jpg
