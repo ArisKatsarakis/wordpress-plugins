@@ -1,0 +1,98 @@
+/**
+ * The following styles get applied both on the front of your site
+ * and in the editor.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+
+.wp-block-create-block-copyright-date-block {
+	background-color: #21759b;
+	color: #fff;
+	padding: 2px;
+}
+
+@import "https://unpkg.com/open-props";
+@import "https://unpkg.com/open-props/normalize.min.css";
+
+
+:root {
+	--main-color: #ffffff;
+	--white-shdow:
+		0 4px 12px rgba(255, 255, 255, 0.3), 0 8px 24px rgba(255, 255, 255, 0.2), 0 0 20px rgba(255, 255, 255, 0.15);
+	--font-body: "GFS Neohelleni", serif;
+}
+
+.bb-event-slider {
+	display: flex;
+	flex-direction: column;
+	height: 70%;
+	overflow: auto;
+	scroll-snap-type: x mandatory;
+	scroll-behavior: smooth;
+	border-collapse: unset;
+	-ms-overflow-style: none;
+	/* IE and Edge */
+	scrollbar-width: none;
+}
+
+.bb-event-slide {
+	margin: 2rem;
+	animation: slideScale linear;
+	animation-timeline: view();
+	animation-range: entry 0% cover 30%;
+	// border: 0.2px solid white;
+	border-radius: 1rem;
+	box-shadow: var(--white-shdow);
+}
+
+
+.bb-event-slide-heading span {
+	font-family: var(--font-body) !important;
+	text-align: center;
+	font-size: 30px;
+}
+
+.bb-event-slide-image {
+	background: var(--white-shdow);
+}
+
+.bb-event-slide-image img {
+	// border: 1px solid white;
+	border-radius: 1rem;
+	box-shadow: 3px 1px 0px 0px white;
+	object-fit: contain;
+}
+
+.bb-event-slide-mini-slider {
+	display: flex;
+	flex-direction: row 10%;
+	justify-content: space-between;
+}
+
+.bb-event-slide-mini-slide {
+	width: 200px;
+	height: auto;
+	margin: 1rem;
+	box-shadow: 1px 1px 0px 0px black;
+	border-radius: 1rem;
+}
+
+.bb-event-slide-mini-slide img {
+	border: 1px solid white;
+	border-radius: 1rem;
+	object-fit: contain;
+}
+
+@keyframes slideScale {
+	from {
+		opacity: 0;
+		transform: translateX(-250px);
+	}
+
+	to {
+		opacity: 1;
+		transform: translateX(0px);
+	}
+}
+
+@media screen and (max-width: 928px) {}
